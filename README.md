@@ -9,7 +9,7 @@ Bridging multi-agent AI systems and the people who actually have to use them.
 
 ## Self-Hosted Multi-Agent AI Fleet
 
-[./architecture.jpeg]
+./architecture.jpeg
 
 I architect and operate a 24/7 multi-agent AI setup split across a cloud VPS, a home mini-PC, and my desktop. My core stack combines **Hermes Agent**, **OpenCode**, **Google Antigravity**, and **OpenMausBot**, communicating over a custom **A2A task bridge** and **Model Context Protocol (MCP)** servers.
 
