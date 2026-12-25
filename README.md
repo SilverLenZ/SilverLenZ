@@ -27,4 +27,3 @@ I architect and operate a 24/7 multi-agent AI setup split across a cloud VPS, a 
 
 - **9+ years** in high-trust customer care, technical support coaching, and financial services (Charles Schwab, Stamps.com).
 - **FINRA SIE** (2025) · **M.S.**, Oregon State University.
-- Targeting **Remote US** (California remote preferred) or **Central Coast CA hybrid** roles in AI Operations, Workflow Architecture, AI Implementation, Solutions Architecture, and Technical CSM.
